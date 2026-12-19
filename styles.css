@@ -160,7 +160,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .sub .hero { min-height: 58vh; min-height: 58svh; padding-bottom: 170px; }
 .sub .hero-in { grid-template-columns: minmax(0, 1fr); }
-.sub .hero.hero-photo { min-height: 100vh; min-height: 100svh; align-items: flex-end; padding-bottom: 200px; }
+.sub .hero.hero-photo { min-height: 100vh; min-height: 100svh; align-items: flex-end; padding-bottom: 170px; }
+.hero-photo .lead { margin-top: 10px; }
 .hero-photo .bg {
   background:
     linear-gradient(180deg, rgba(14, 22, 32, .35) 0%, rgba(14, 22, 32, .1) 30%, rgba(14, 22, 32, .5) 62%, rgba(14, 22, 32, .45) 100%),
