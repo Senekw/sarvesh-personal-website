@@ -1,26 +1,11 @@
-@font-face {
-  font-family: "Epunda Slab";
-  src: url("fonts/epunda-slab.woff2") format("woff2");
-  font-weight: 300 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Kumbh Sans";
-  src: url("fonts/kumbh-sans.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
   --ink: #1F2328;
   --text: #4A4F55;
   --muted: #6B7178;
   --navy: #1F3552;
   --link: #2F5B8F;
-  --serif: "Epunda Slab", Georgia, serif;
-  --sans: "Kumbh Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -97,7 +82,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .pfp { margin: 0; animation: rise .9s cubic-bezier(.2, .7, .2, 1) .15s both; }
 .pfp img {
   display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
-  border-radius: 14px;
+  border-radius: 6px;
   box-shadow: 0 24px 48px -20px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 255, 255, .25);
 }
 .hero-text > * { animation: rise .9s cubic-bezier(.2, .7, .2, 1) both; }
@@ -108,14 +93,12 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 
 .hero-text { text-shadow: 0 2px 18px rgba(8, 14, 22, .45); }
-.news { display: inline-block; margin-bottom: 18px; font-size: 16px; color: rgba(255, 255, 255, .92); }
-.news:hover { color: #fff; }
-.hero h1 { margin: 0; font: 450 clamp(40px, 5.4vw, 70px)/1.04 var(--serif); color: #fff; text-wrap: balance; }
+.hero h1 { margin: 0; font: 500 clamp(40px, 5.4vw, 70px)/1.02 var(--serif); letter-spacing: -0.03em; color: #fff; text-wrap: balance; }
 .lead { margin: 18px 0 0; max-width: 520px; font-size: clamp(18px, 2vw, 20px); line-height: 1.55; color: rgba(255, 255, 255, .94); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .button {
   display: inline-flex; align-items: center; justify-content: center;
-  min-height: 48px; padding: 13px 24px; border-radius: 999px;
+  min-height: 48px; padding: 13px 24px; border-radius: 6px;
   font: 500 17px/1 var(--sans); text-decoration: none; text-shadow: none;
   background: #fff; color: var(--ink); border: 1.5px solid #fff;
   transition: transform .2s ease, background-color .2s ease;
@@ -128,9 +111,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .page { max-width: 1000px; margin: 0 auto; padding: 8px 24px 0; }
 .page section { padding-top: 56px; }
 .sub .page section { padding-top: 64px; }
-.page h1, .page h2 { margin: 0 0 22px; font: 450 clamp(30px, 3.6vw, 38px)/1.15 var(--serif); color: var(--navy); }
+.page h1, .page h2 { margin: 0 0 22px; font: 500 clamp(30px, 3.6vw, 38px)/1.15 var(--serif); letter-spacing: -0.02em; color: var(--navy); }
 .page p { margin: 0 0 16px; max-width: 760px; }
-.big { font: 450 clamp(19px, 2.1vw, 22px)/1.5 var(--serif); color: var(--ink); }
+.big { font: 400 clamp(19px, 2.1vw, 22px)/1.5 var(--serif); color: var(--ink); }
 
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; }
 .links span { padding: 0 8px; color: #A3A9B0; }
@@ -146,7 +129,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .park { display: block; color: var(--text); text-decoration: none; }
 .park:hover { text-decoration: none; }
 .park img {
-  display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px;
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 5px;
   transition: transform .35s ease, box-shadow .35s ease;
 }
 .park:hover img { transform: translateY(-3px); box-shadow: 0 16px 30px -18px rgba(20, 30, 45, .45); }
@@ -180,4 +163,5 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .js .reveal { opacity: 1; transform: none; }
 }
 
-.enter { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+
+.sub .hero { min-height: 82vh; min-height: 82svh; }

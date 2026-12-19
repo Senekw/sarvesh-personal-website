@@ -9,5 +9,3 @@ python3 -m http.server 8149
 ```
 
 Then open http://localhost:8149.
-
-Fonts are Epunda Slab and Kumbh Sans, both under the SIL Open Font License (see `fonts/`).
