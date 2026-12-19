@@ -48,7 +48,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   position: absolute; inset: -24px; z-index: 0;
   background:
     linear-gradient(180deg, rgba(14, 22, 32, .62) 0%, rgba(14, 22, 32, .42) 40%, rgba(14, 22, 32, .3) 75%, rgba(14, 22, 32, .2) 100%),
-    url("img/hero-park.webp") center 42% / cover no-repeat;
+    var(--hero, url("img/hero-park.webp")) center 42% / cover no-repeat;
   animation: settle 16s cubic-bezier(.2, .6, .2, 1) both;
 }
 @keyframes settle { from { transform: scale(1.1); } to { transform: scale(1); } }
@@ -81,7 +81,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   --name: clamp(40px, 5.4vw, 70px);
 }
 .pfp {
-  grid-column: 2; grid-row: 1; align-self: center;
+  grid-column: 2; grid-row: 1; align-self: end;
   width: clamp(260px, 24vw, 340px); margin: 0; padding: 10px;
   background: #fff; border-radius: 6px;
   box-shadow: 0 28px 56px -24px rgba(0, 0, 0, .6), 0 2px 6px rgba(0, 0, 0, .12);
