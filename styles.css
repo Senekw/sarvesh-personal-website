@@ -40,7 +40,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   position: relative; overflow: hidden;
   min-height: 100vh; min-height: 100svh;
   display: flex; align-items: center;
-  padding: 110px 24px 150px;
+  padding: 110px 24px 200px;
   color: #fff;
   background: #3F5363;
 }
@@ -48,7 +48,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   position: absolute; inset: -24px; z-index: 0;
   background:
     linear-gradient(180deg, rgba(14, 22, 32, .62) 0%, rgba(14, 22, 32, .42) 40%, rgba(14, 22, 32, .3) 75%, rgba(14, 22, 32, .2) 100%),
-    var(--hero, url("img/hero-park.webp")) center 42% / cover no-repeat;
+    var(--hero, url("img/hero-park.webp")) var(--hero-pos, center 42%) / cover no-repeat;
   animation: settle 16s cubic-bezier(.2, .6, .2, 1) both;
 }
 @keyframes settle { from { transform: scale(1.1); } to { transform: scale(1); } }
@@ -129,16 +129,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .item p { font-size: 16px; }
 .item .links { margin-top: -6px; font-size: 15px; }
 
-.parks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
-.park { display: block; color: var(--text); text-decoration: none; }
-.park:hover { text-decoration: none; }
-.park img {
-  display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 5px;
-  transition: transform .35s ease, box-shadow .35s ease;
-}
-.park:hover img { transform: translateY(-3px); box-shadow: 0 16px 30px -18px rgba(20, 30, 45, .45); }
-.park span { display: block; margin-top: 10px; font-size: 15px; color: var(--muted); }
-.park b { display: block; font: 500 18px/1.3 var(--serif); color: var(--ink); }
 
 .foot { max-width: 1000px; margin: 72px auto 0; padding: 0 24px 56px; font-size: 14px; color: var(--muted); }
 .foot p { margin: 0 0 6px; }
@@ -159,7 +149,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .tabs { padding-top: 18px; }
   .tabs a { font-size: 15px; }
   .hero { padding-top: 80px; }
-  .parks { grid-template-columns: 1fr; }
   .button { min-height: 44px; padding: 11px 20px; font-size: 16px; }
 }
 
@@ -169,7 +158,20 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 
 
-.sub .hero { min-height: 58vh; min-height: 58svh; padding-bottom: 120px; }
+.sub .hero { min-height: 58vh; min-height: 58svh; padding-bottom: 170px; }
 .sub .hero-in { grid-template-columns: minmax(0, 1fr); }
+.sub .hero.hero-photo { min-height: 100vh; min-height: 100svh; align-items: flex-end; padding-bottom: 200px; }
+.hero-photo .bg {
+  background:
+    linear-gradient(180deg, rgba(14, 22, 32, .35) 0%, rgba(14, 22, 32, .1) 30%, rgba(14, 22, 32, .5) 62%, rgba(14, 22, 32, .45) 100%),
+    var(--hero) var(--hero-pos, center top) / cover no-repeat;
+}
 .sub .hero-text { grid-column: 1; }
 .sub .page section { padding-top: 24px; }
+
+.visited {
+  position: absolute; z-index: 3; bottom: 150px; right: max(24px, calc((100% - 952px) / 2)); left: 24px;
+  margin: 0; text-align: right; font-size: 14px; line-height: 1.4; color: rgba(255, 255, 255, .92);
+  text-shadow: 0 1px 10px rgba(8, 14, 22, .6);
+  animation: rise .9s cubic-bezier(.2, .7, .2, 1) .8s both;
+}
